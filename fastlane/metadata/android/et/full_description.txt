@@ -1,6 +1,6 @@
 ⚠ See ei ole Euroopa Liidu ega Euroopa Komisjoni ametlik rakendus.
 
-Miljon allkirja vähemalt seitsmest ELi riigist võib paluda Euroopa Komisjonil teha ettepanek uue õigusakti kohta. ECI Support Centre aitab jälgida kõiki Euroopa kodanikualgatusi, allkirjastada need, mida toetate, ja teada saada, kuidas need lõppevad.
+Miljon allkirja vähemalt seitsmest ELi riigist võib paluda Euroopa Komisjonil teha ettepanek uue õigusakti kohta. Citizens' Initiative Watch aitab jälgida kõiki Euroopa kodanikualgatusi, allkirjastada need, mida toetate, ja teada saada, kuidas need lõppevad.
 
 • Kõik algatused ühes kohas
 Sirvige kõiki registreeritud algatusi: allkirjade kogumine, algab peagi, edukad, komisjon on vastanud, ebapiisav toetus või tagasi võetud. Otsige, filtreerige ja sorteerige neid ning jälgige neid, mis teile korda lähevad.
@@ -25,7 +25,7 @@ Kontot, reklaame ega jälgimist ei ole. Algatused, mida jälgite või märgite a
 
 Lisaks: hele ja tume teema, TalkBacki tugi, suur tekst ja tahvelarvutitele sobiv paigutus.
 
-ECI Support Centre on loonud Pirate Party of Greece ning see on avatud lähtekoodiga MIT-litsentsi alusel.
+Citizens' Initiative Watch on loonud Pirate Party of Greece ning see on avatud lähtekoodiga MIT-litsentsi alusel.
 
 Andmed:
 • https://citizens-initiative.europa.eu/find-initiative_et

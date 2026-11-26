@@ -1,6 +1,6 @@
 ⚠ Es ist keine offizielle App der Europäischen Union oder der Europäischen Kommission.
 
-Eine Million Unterschriften aus mindestens sieben EU-Ländern können die Europäische Kommission auffordern, einen neuen Rechtsakt vorzuschlagen. ECI Support Centre hilft Ihnen, jede Europäische Bürgerinitiative zu verfolgen, die zu unterzeichnen, die Sie unterstützen, und zu erfahren, wie sie ausgehen.
+Eine Million Unterschriften aus mindestens sieben EU-Ländern können die Europäische Kommission auffordern, einen neuen Rechtsakt vorzuschlagen. Citizens' Initiative Watch hilft Ihnen, jede Europäische Bürgerinitiative zu verfolgen, die zu unterzeichnen, die Sie unterstützen, und zu erfahren, wie sie ausgehen.
 
 • Alle Initiativen an einem Ort
 Durchsuchen Sie jede registrierte Initiative: Sammlung läuft, beginnt bald, erfolgreich, von der Kommission beantwortet, nicht genug Unterstützung oder zurückgezogen. Suchen, filtern und sortieren Sie sie und folgen Sie denen, die Ihnen wichtig sind.
@@ -25,7 +25,7 @@ Kein Konto, keine Werbung, kein Tracking. Was Sie verfolgen oder als unterzeichn
 
 Außerdem: helles und dunkles Design, TalkBack-Unterstützung, große Schrift und ein Layout für Tablets.
 
-ECI Support Centre wurde von der Pirate Party of Greece entwickelt und ist Open Source unter der MIT-Lizenz.
+Citizens' Initiative Watch wurde von der Pirate Party of Greece entwickelt und ist Open Source unter der MIT-Lizenz.
 
 Daten:
 • https://citizens-initiative.europa.eu/find-initiative_de

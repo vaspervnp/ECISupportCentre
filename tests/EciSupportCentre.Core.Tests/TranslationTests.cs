@@ -40,7 +40,7 @@ public partial class TranslationTests
             _ = string.Format(System.Globalization.CultureInfo.InvariantCulture, translated[key], 1, DateTime.UnixEpoch);
         }
 
-        Assert.Equal("ECI Support Centre", translated["AppName"]);
+        Assert.Equal("Citizens' Initiative Watch", translated["AppName"]);
     }
 
     private static Dictionary<string, string> Read(string file) =>

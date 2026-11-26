@@ -11,7 +11,7 @@
     <Deterministic>true</Deterministic>
 
     <Authors>Vassilis Perantzakis</Authors>
-    <Product>ECI Support Centre</Product>
+    <Product>Citizens' Initiative Watch</Product>
     <RepositoryUrl>https://github.com/vaspervnp/ECISupportCentre</RepositoryUrl>
   </PropertyGroup>
 

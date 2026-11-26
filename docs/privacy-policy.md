@@ -1,8 +1,8 @@
-# Privacy policy: ECI Support Centre
+# Privacy policy: Citizens' Initiative Watch
 
 *Last updated: 16 November 2026*
 
-ECI Support Centre is a free, open-source Android app, created by the Pirate Party of Greece, for following the European Citizens' Initiatives. It is not an official app of the European Union or the European Commission.
+Citizens' Initiative Watch is a free, open-source Android app, created by the Pirate Party of Greece, for following the European Citizens' Initiatives. It is not an official app of the European Union or the European Commission.
 
 **In short:** the app has no accounts, no ads, no analytics and no tracking. It collects no personal data, and nothing you do in the app is sent to us.
 

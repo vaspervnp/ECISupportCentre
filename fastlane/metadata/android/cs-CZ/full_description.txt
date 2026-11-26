@@ -1,6 +1,6 @@
 ⚠ Není to oficiální aplikace Evropské unie ani Evropské komise.
 
-Milion podpisů z nejméně sedmi zemí EU může vyzvat Evropskou komisi, aby navrhla nový právní předpis. ECI Support Centre vám pomůže sledovat každou evropskou občanskou iniciativu, podepsat ty, které podporujete, a zjistit, jak skončí.
+Milion podpisů z nejméně sedmi zemí EU může vyzvat Evropskou komisi, aby navrhla nový právní předpis. Citizens' Initiative Watch vám pomůže sledovat každou evropskou občanskou iniciativu, podepsat ty, které podporujete, a zjistit, jak skončí.
 
 • Všechny iniciativy na jednom místě
 Procházejte všechny registrované iniciativy: se sběrem podpisů, které brzy začnou, úspěšné, zodpovězené Komisí, s nedostatečnou podporou nebo stažené. Vyhledávejte, filtrujte a řaďte je a sledujte ty, na kterých vám záleží.
@@ -25,7 +25,7 @@ Aplikace je k dispozici ve všech 24 úředních jazycích EU a každou iniciati
 
 Dále: světlý a tmavý motiv, podpora TalkBack, velké písmo a rozvržení pro tablety.
 
-ECI Support Centre vytvořila Pirate Party of Greece a jde o open source pod licencí MIT.
+Citizens' Initiative Watch vytvořila Pirate Party of Greece a jde o open source pod licencí MIT.
 
 Data:
 • https://citizens-initiative.europa.eu/find-initiative_cs

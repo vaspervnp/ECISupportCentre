@@ -1,4 +1,4 @@
-# ECI Support Centre
+# Citizens' Initiative Watch
 
 An Android app (phone and tablet) for following the **European Citizens' Initiatives** published on [citizens-initiative.europa.eu](https://citizens-initiative.europa.eu/index_en).
 

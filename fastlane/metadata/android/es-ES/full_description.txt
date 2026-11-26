@@ -1,6 +1,6 @@
 ⚠ No es una aplicación oficial de la Unión Europea ni de la Comisión Europea.
 
-Un millón de firmas de al menos siete países de la UE pueden pedir a la Comisión Europea que proponga una nueva ley. ECI Support Centre le ayuda a seguir cada iniciativa ciudadana europea, a firmar las que apoya y a saber cómo terminan.
+Un millón de firmas de al menos siete países de la UE pueden pedir a la Comisión Europea que proponga una nueva ley. Citizens' Initiative Watch le ayuda a seguir cada iniciativa ciudadana europea, a firmar las que apoya y a saber cómo terminan.
 
 • Todas las iniciativas en un solo lugar
 Explore todas las iniciativas registradas: recogida de firmas, próximo inicio, con éxito, respondidas por la Comisión, sin apoyo suficiente o retiradas. Busque, filtre y ordénelas, y siga las que le importan.
@@ -25,7 +25,7 @@ Sin cuenta, sin anuncios, sin rastreo. Lo que sigue o marca como firmado se qued
 
 Además: tema claro y oscuro, compatibilidad con TalkBack, texto grande y un diseño para tabletas.
 
-ECI Support Centre ha sido creada por Pirate Party of Greece y es de código abierto bajo la licencia MIT.
+Citizens' Initiative Watch ha sido creada por Pirate Party of Greece y es de código abierto bajo la licencia MIT.
 
 Datos:
 • https://citizens-initiative.europa.eu/find-initiative_es

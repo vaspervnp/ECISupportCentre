@@ -1,6 +1,6 @@
 ⚠ Tā nav oficiāla Eiropas Savienības vai Eiropas Komisijas lietotne.
 
-Viens miljons parakstu no vismaz septiņām ES valstīm var aicināt Eiropas Komisiju ierosināt jaunu tiesību aktu. ECI Support Centre palīdz sekot katrai Eiropas pilsoņu iniciatīvai, parakstīt tās, kuras atbalstāt, un uzzināt, kā tās noslēdzas.
+Viens miljons parakstu no vismaz septiņām ES valstīm var aicināt Eiropas Komisiju ierosināt jaunu tiesību aktu. Citizens' Initiative Watch palīdz sekot katrai Eiropas pilsoņu iniciatīvai, parakstīt tās, kuras atbalstāt, un uzzināt, kā tās noslēdzas.
 
 • Visas iniciatīvas vienuviet
 Pārlūkojiet visas reģistrētās iniciatīvas: notiek parakstu vākšana, drīz sāksies, sekmīgas, saņemta Komisijas atbilde, nepietiekams atbalsts vai atsauktas. Meklējiet, filtrējiet un kārtojiet tās un sekojiet tām, kas jums svarīgas.
@@ -25,7 +25,7 @@ Nav konta, nav reklāmu, nav izsekošanas. Tas, kam sekojat vai ko atzīmējat k
 
 Turklāt: gaišs un tumšs motīvs, TalkBack atbalsts, liels teksts un izkārtojums planšetdatoriem.
 
-ECI Support Centre ir izveidojusi Pirate Party of Greece, un tā ir atvērtā koda lietotne ar MIT licenci.
+Citizens' Initiative Watch ir izveidojusi Pirate Party of Greece, un tā ir atvērtā koda lietotne ar MIT licenci.
 
 Dati:
 • https://citizens-initiative.europa.eu/find-initiative_lv

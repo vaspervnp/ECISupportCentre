@@ -11,11 +11,11 @@
     <MauiXamlInflator>SourceGen</MauiXamlInflator>
 
     <!-- App identity -->
-    <ApplicationTitle>ECI Support Centre</ApplicationTitle>
+    <ApplicationTitle>Citizens' Initiative Watch</ApplicationTitle>
     <ApplicationId>io.github.vaspervnp.ecisupportcentre</ApplicationId>
-    <ApplicationDisplayVersion>1.0.2</ApplicationDisplayVersion>
+    <ApplicationDisplayVersion>1.0.3</ApplicationDisplayVersion>
     <!-- versionCode: must grow with every upload to Google Play. -->
-    <ApplicationVersion>4</ApplicationVersion>
+    <ApplicationVersion>5</ApplicationVersion>
 
     <!-- Android 7.0 (API 24) and later -->
     <SupportedOSPlatformVersion>24.0</SupportedOSPlatformVersion>
