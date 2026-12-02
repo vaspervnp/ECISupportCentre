@@ -36,7 +36,7 @@ public static class BackgroundSync
 #if DEBUG
     /// <summary>
     /// Debug builds only: runs <see cref="SyncWorker"/> once after a short delay, so the background path can be tried
-    /// without waiting for the period: <c>adb shell am start -n io.github.vaspervnp.ecisupportcentre/crc641f9ab5b7e96c61fb.MainActivity --ez eci_debug_sync true</c>.
+    /// without waiting for the period: <c>adb shell am start -n io.github.vaspervnp.ciwatch/crc641f9ab5b7e96c61fb.MainActivity --ez eci_debug_sync true</c>.
     /// </summary>
     public static void RunOnceSoon(Context context)
     {
@@ -55,7 +55,7 @@ public sealed class AndroidSyncScheduler : ISyncScheduler
 }
 
 /// <summary>One background sync: register, details, news, then notifications (inside <see cref="DataService.SyncAsync"/>).</summary>
-[Register("io.github.vaspervnp.ecisupportcentre.SyncWorker")]
+[Register("io.github.vaspervnp.ciwatch.SyncWorker")]
 public sealed class SyncWorker(Context context, WorkerParameters parameters) : Worker(context, parameters)
 {
     public override Result DoWork()

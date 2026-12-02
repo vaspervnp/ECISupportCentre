@@ -86,7 +86,7 @@ dotnet test tests/EciSupportCentre.Data.Tests
 Try the background sync without waiting for its 12-hour period (Debug builds only): the app queues one `SyncWorker` run 15 seconds later; press Home to put the app in the background meanwhile.
 
 ```bash
-adb shell am start -n io.github.vaspervnp.ecisupportcentre/crc641f9ab5b7e96c61fb.MainActivity --ez eci_debug_sync true
+adb shell am start -n io.github.vaspervnp.ciwatch/crc641f9ab5b7e96c61fb.MainActivity --ez eci_debug_sync true
 ```
 
 Run the live tests against the real ECI services (bash):
@@ -98,7 +98,7 @@ ECI_LIVE_TESTS=1 dotnet test tests/EciSupportCentre.Core.Tests --filter Category
 Smoke test of an APK on a connected emulator or device (bash; installs from scratch, waits for the first sync, opens every tab and an initiative, and fails on a crash, an ANR or an empty list):
 
 ```bash
-scripts/smoke-test.sh path/to/io.github.vaspervnp.ecisupportcentre-Signed.apk
+scripts/smoke-test.sh path/to/io.github.vaspervnp.ciwatch-Signed.apk
 ```
 
 ## Release

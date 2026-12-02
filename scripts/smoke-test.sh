@@ -12,7 +12,7 @@ APK=${1:?usage: smoke-test.sh path/to/app.apk}
 ADB=${ADB:-adb}
 PYTHON=${PYTHON:-python3}
 command -v "$PYTHON" >/dev/null 2>&1 || PYTHON=python
-PKG=io.github.vaspervnp.ecisupportcentre
+PKG=io.github.vaspervnp.ciwatch
 SYNC_TIMEOUT=${SYNC_TIMEOUT:-180}
 WORK=$(mktemp -d)
 trap 'rm -rf "$WORK"' EXIT

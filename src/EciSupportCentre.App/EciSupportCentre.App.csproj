@@ -12,7 +12,7 @@
 
     <!-- App identity -->
     <ApplicationTitle>Citizens' Initiative Watch</ApplicationTitle>
-    <ApplicationId>io.github.vaspervnp.ecisupportcentre</ApplicationId>
+    <ApplicationId>io.github.vaspervnp.ciwatch</ApplicationId>
     <ApplicationDisplayVersion>1.0.3</ApplicationDisplayVersion>
     <!-- versionCode: must grow with every upload to Google Play. -->
     <ApplicationVersion>5</ApplicationVersion>
