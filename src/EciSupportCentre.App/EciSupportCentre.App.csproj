@@ -22,6 +22,15 @@
   </PropertyGroup>
 
   <!--
+    Release builds shrink and obfuscate the Java/Kotlin part of the app (AndroidX, MAUI and our Java callable
+    wrappers) with R8. The R8 mapping file goes into the .aab, so Google Play can deobfuscate crash reports.
+    The C# code is not affected: it is compiled to .NET assemblies, which R8 does not touch.
+  -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <AndroidLinkTool>r8</AndroidLinkTool>
+  </PropertyGroup>
+
+  <!--
     Release signing for Google Play. Pass the keystore with -p:EciKeystore=path/to/upload.keystore -p:EciKeyAlias=upload
     and the password in the environment variable ECI_KEYSTORE_PASSWORD (never on the command line or in a file here).
     Without EciKeystore, Release builds are signed with the local debug key, which is fine for testing only.
