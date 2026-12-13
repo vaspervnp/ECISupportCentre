@@ -13,9 +13,9 @@
     <!-- App identity -->
     <ApplicationTitle>Citizens' Initiative Watch</ApplicationTitle>
     <ApplicationId>io.github.vaspervnp.ciwatch</ApplicationId>
-    <ApplicationDisplayVersion>1.0.3</ApplicationDisplayVersion>
+    <ApplicationDisplayVersion>1.0.4</ApplicationDisplayVersion>
     <!-- versionCode: must grow with every upload to Google Play. -->
-    <ApplicationVersion>5</ApplicationVersion>
+    <ApplicationVersion>6</ApplicationVersion>
 
     <!-- Android 7.0 (API 24) and later -->
     <SupportedOSPlatformVersion>24.0</SupportedOSPlatformVersion>
@@ -29,6 +29,32 @@
   <PropertyGroup Condition="'$(Configuration)' == 'Release'">
     <AndroidLinkTool>r8</AndroidLinkTool>
   </PropertyGroup>
+
+  <!--
+    Native debug symbols for Google Play, so native crashes in the Play Console show function names.
+    Of the native libraries in the app only the .NET for Android runtime (libmonodroid.so) comes with a symbol table;
+    the other runtime libraries, the AOT-compiled assemblies and SQLite are shipped stripped, without separate symbol
+    files. The symbol table goes into the .aab as BUNDLE-METADATA/com.android.tools.build.debugsymbols/<abi>/*.so.sym,
+    which Google Play reads on upload.
+  -->
+  <Target Name="EciAddNativeDebugSymbols" AfterTargets="_PrepareBuildApk"
+          Condition="'$(Configuration)' == 'Release' and '$(AndroidPackageFormat)' == 'aab'">
+    <ItemGroup>
+      <_EciSymbolSource Include="@(FrameworkNativeLibrary)" Condition="'%(FrameworkNativeLibrary.Filename)' == 'libmono-android.release'" />
+      <_EciSymbolSource Condition="'%(_EciSymbolSource.RuntimeIdentifier)' == 'android-arm64'"><Abi>arm64-v8a</Abi></_EciSymbolSource>
+      <_EciSymbolSource Condition="'%(_EciSymbolSource.RuntimeIdentifier)' == 'android-x64'"><Abi>x86_64</Abi></_EciSymbolSource>
+      <_EciSymbolSource Condition="'%(_EciSymbolSource.RuntimeIdentifier)' == 'android-arm'"><Abi>armeabi-v7a</Abi></_EciSymbolSource>
+      <_EciSymbolSource Condition="'%(_EciSymbolSource.RuntimeIdentifier)' == 'android-x86'"><Abi>x86</Abi></_EciSymbolSource>
+      <_EciSymbolFile Include="@(_EciSymbolSource->'$(MSBuildProjectDirectory)\$(IntermediateOutputPath)native-debug-symbols\%(Abi)\libmonodroid.so.sym')">
+        <Source>%(_EciSymbolSource.FullPath)</Source>
+      </_EciSymbolFile>
+    </ItemGroup>
+    <MakeDir Directories="@(_EciSymbolFile->'%(RootDir)%(Directory)')" />
+    <Exec Command="&quot;$(AndroidBinUtilsDirectory)llvm-objcopy&quot; --only-keep-debug &quot;%(_EciSymbolFile.Source)&quot; &quot;%(_EciSymbolFile.Identity)&quot;" />
+    <ItemGroup>
+      <AndroidAppBundleMetaDataFile Include="@(_EciSymbolFile->'com.android.tools.build.debugsymbols/%(Abi)/libmonodroid.so.sym:%(Identity)')" />
+    </ItemGroup>
+  </Target>
 
   <!--
     Release signing for Google Play. Pass the keystore with -p:EciKeystore=path/to/upload.keystore -p:EciKeyAlias=upload
